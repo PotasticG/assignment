@@ -1,0 +1,124 @@
+V SRI KRISHNA DEVA RAYUDU
+
+AI & ML ENGINEER
+
+
+
+skdr2311@gmail.com | +91 73494 01111 | Bengaluru
+
+
+
+TECHNICAL SKILLS
+
+Programming & Databases: Python, Java, SQL, PostgreSQL
+
+
+
+AI & Machine Learning: Artificial Intelligence, Machine Learning, Data Science, Deep Learning, Generative AI, LangChain, LLMs
+
+
+
+Web & Cloud: HTML, CSS, JS, React, TailwindCSS, Cloud Computing (GCP, Azure)
+
+
+
+Tools & Platforms: Git, GitHub, Jira
+
+
+
+PROJECTS
+
+CS Agent: A PPT Generation Tool | LangChain, Azure OpenAI, Python
+
+
+
+Engineered an AI agent to automatically generate new PowerPoint presentations by extracting and repurposing content from existing files. The system uses LangChain and Azure OpenAI Assistants to produce structured JSON content, which is then parsed by a custom Python script to create professionally formatted presentations.
+
+
+
+Self-Healing Test Analysis Tool | React, PostgreSQL, Python, LLM
+
+
+
+Developed a full-stack tool to enhance CI/CD testing processes. The system analyzes test reports from GitHub Actions, uses LLMs to identify and attempt to self-heal failed scripts, and logs detailed failure analysis in a PostgreSQL database. The React-based dashboard provides status updates and facilitates bug reporting to Jira.
+
+
+
+Test Coverage Agent | LangChain, Azure OpenAI, React
+
+
+
+Created an intelligent agent to assess the coverage of test cases against user stories. This tool utilizes LangChain and Azure OpenAI to identify gaps and automatically generate new test cases, ensuring comprehensive software testing. The results and newly generated tests are displayed on a user-friendly React frontend.
+
+
+
+Sign Language Interpreter | Deep Convolutional Networks - Mar 2024 Developed a sign language interpreter using Deep Convolutional Networks to recognize and interpret sign language gestures from live video input.
+
+
+
+Image Content Describer | TensorFlow, NLTK, Python - Sep 2023 Designed a neural system for image captioning, based on the "Show, Attend and Tell" paper, using a CNN to extract visual features and an LSTM network to decode them into a sentence.
+
+
+
+Virtual Assistance for Visually Impaired | Python with Machine Learning - Oct 2022 Created a virtual assistant for the visually impaired using Python and machine learning to provide real-time audio feedback and assistance based on live video input.
+
+CS Agent Presentation Generator – Designed and developed an AI-powered presentation generator using LangChain, AzureOpenAI, and Python to transform structured content from existing presentations into polished, on-brand PowerPoint slides. Automated layout selection, content formatting, and media placement, reducing manual slide preparation time from hours to minutes.
+Self-Healing Agent – Developed a complete full-stack solution to enhance CI/CD reliability by parsing GitHub Actions reports, diagnosing failures with LLMs, and automatically generating script fixes. Integrated PostgreSQL for storing results, built a React dashboard for real-time monitoring, and connected to Jira for automated defect creation and tracking, cutting resolution times significantly.
+Insurance Assistant - Developed a multilingual OpenAI Agents SDK system in English and Spanish that uses an Orchestrator to classify user intent and route insurance queries through specialized Intent Analysis, Document Processing, and Verification agents. Integrated an Unqork frontend to automate end-to-end policy workflows and real-time document validation.
+QConnect - Developed a Microsoft Copilot Studio POC featuring QConnect, a master agent that intelligently routes queries to specialized sub-agents for automated resolution. Integrated a SharePoint knowledge base, an SDP Assistance agent for OneDrive policy retrieval, and a FinOps agent leveraging an MCP server for real-time AWS cost insights, significantly streamlining multi-domain data access and cloud cost management.
+
+
+
+
+
+
+
+WORK EXPERIENCE
+
+
+
+Software Developer | SLK Software Pvt Ltd - Nov 2024 - Present 
+
+
+
+Head AI Research Intern | Change Management Enterprise - Apr 2024 – May 2024 Managed a team, leading research on NLP and AI in education, prototyping AI solutions, and assessing AI's impact on teaching methods.
+
+
+
+Research Intern | Compsoft Technologies - Aug 2023 – Oct 2023 Completed a project on "Voice Assistance for Visually Impaired" using advanced voice recognition and natural language processing technologies to create a user-friendly solution.
+
+
+
+Exclusive Paid Intern | Sookshmas E-learning - Aug 2022 – Oct 2023 Developed a full e-commerce website, mentored over 200 students in project implementation, and served as Head Editor and Content Creator for the "SBK CS GEEKS" YouTube channel.
+
+
+
+EDUCATION
+
+BE Artificial Intelligence & Machine Learning | GMIT, Davangere - Nov 2020 – May 2024 Focused on AI and machine learning fundamentals with Python programming and gained practical skills through hands-on projects for real-world problem-solving.
+
+
+
+CERTIFICATIONS
+
+Data Science | Professional Certification, Coursera, IBM
+
+
+
+Google Analytics | Professional Certification, Skillshop, Google
+
+
+
+Generative AI | Professional Certification, Skillshop, Google
+
+
+
+Deep Learning | Course Certification, Coursera
+
+
+
+Cloud Computing | Course Certification, Cloud Skill Boost, Google
+
+
+
+Front-End Design | Professional Certification, Udemy
